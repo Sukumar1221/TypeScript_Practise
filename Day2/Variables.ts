@@ -65,12 +65,18 @@ console.log(city)
 */
 
 //Reintisialation
-let x=20
+/*let x=20
 x=30
 console.log(x)
 const num;
 num = 30;
 console.log(num);
+*/
+
+let a;
+console.log(a)
+a=10;
+console.log(a)
 
 
 
