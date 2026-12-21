@@ -81,6 +81,16 @@ console.log(total)
 let nullValue:null=null;
 console.log(nullValue)
 
+/*
+Union
+*/
+let id:number | String | boolean
+
+id='123welcome';
+id=true;
+id=123;
+console.log(id)
+
 
 
 
