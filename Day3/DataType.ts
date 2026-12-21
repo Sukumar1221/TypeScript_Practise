@@ -31,7 +31,7 @@ console.log(typeof(isStudent));
 /*
 singlequote('')
 doubleQuote("")
-backtick(~~)
+backtick(``)
 
 */
 let firstName:String="Sukumar"
